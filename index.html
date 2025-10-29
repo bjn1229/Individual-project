@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reaction Clicker Game</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    #gameArea {
+      width: 600px;
+      height: 400px;
+      background: #fff;
+      border: 3px solid #333;
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #target {
+      width: 40px;
+      height: 40px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+      cursor: pointer;
+      transition: transform .1s;
+    }
+
+    #target:active {
+      transform: scale(0.8);
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: .2s;
+    }
+
+    button:hover {
+      background: #005dc7;
+    }
+
+    #info {
+      font-weight: bold;
+      margin: 10px;
+      font-size: 18px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div id="info">Press Start to Play!</div>
+  <div id="gameArea">
+    <div id="target"></div>
+  </div>
+
+  <button onclick="startGame()">Start Game</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
